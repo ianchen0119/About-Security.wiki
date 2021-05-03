@@ -6,10 +6,10 @@ SSRF 全名為 Server-Side Request Forgery ，是一種由 Hacker 構建惡意�
 ### 案例分析： SSRFrog
 SSRFrog 為 Bamboo Fox 2021 CTF 中的挑戰之一
 
-![SSRFrog Challenge](media/ssrfrog-challenge.png)
+![SSRFrog Challenge](https://github.com/sambrow/ctf-writeups-2021/raw/master/bamboo-fox/ssrfrog/media/ssrfrog-challenge.png)
 
 Clicking the link gives us this page:
-![SSRFrog Page](media/ssrfrog-page.png)
+![SSRFrog Page](https://github.com/sambrow/ctf-writeups-2021/raw/master/bamboo-fox/ssrfrog/media/ssrfrog-page.png)
 
 First thing we did is do View Source on the page and we saw this in a comment:
 
@@ -48,3 +48,7 @@ app.get('/', (req, res) => {
 
 app.listen(3000, '0.0.0.0');
 ```
+
+### 網址混淆器
+
+[Domain Obfuscator](https://github.com/splitline/domain-obfuscator)
