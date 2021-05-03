@@ -52,3 +52,7 @@ app.listen(3000, '0.0.0.0');
 ### 網址混淆器
 
 [Domain Obfuscator](https://github.com/splitline/domain-obfuscator)
+
+## Reference
+
+- [ctf-writeups-2021](https://github.com/sambrow/ctf-writeups-2021/blob/master/bamboo-fox/ssrfrog/README.md)
