@@ -4,9 +4,20 @@ SQL Injection 是發生於應用程式與資料庫層的安全漏洞。簡單來
 
 ### Sqlmap
 
+[Sqlmap](https://sqlmap.org/) 是一個開源的資料庫滲透工具，我們可以使用它測試後端與資料庫之間是否有弱點存在。
+如果你已經安裝了 Kali Linux ，恭喜你，你已經有安裝好的 sqlmap 可以用囉!
+一般來說，我們可以先從一些小地方觀察出網站是不是有可注入的點，接下來就可以使用 Sqlmap 進行滲透測試:
+```shell=
+sqlmap -u http://我是砲灰.com/artists.php?artist=1 --dbs
+```
+如果 sqlmap 有成功抓到資料庫的類型，它會詢問你是否要測試其他的 DBSM 以及加身 RISK and Value ，一般來說，等級越高就會越花時間。
+接下來的步驟，可以參考下方的案例分析。
+
 ### Sqlmap 實際攻擊流程:
 1. 檢測來源是否穩定
 2. 請求參數是否為 Dynamic
+   > Dynamic 的定義:
+   > 如果這個 Get/Post parameter 變更後會影響網站回傳的內容，代表這個參數是 Dynamic 的。
 3. 辨識資料庫種類
 4. 開始注入攻擊並取得存取權限
 
