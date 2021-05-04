@@ -10,6 +10,17 @@ OWASP 維護了一個列表，紀錄了常見的資安漏洞，這個列表每 2
 
 ![OWASP Top 10](https://www.synopsys.com/content/dam/synopsys/sig-assets/images/owasp-top-10.jpg.imgw.850.x.jpg)
 
-### 使用 OpenVAS 進行弱點掃描 (待更新)
+1. Injection 注入攻擊
+2. Broken Authentication
+3. Sensitive Data Exposure
+4. XML External Entities (XXE)
+5. Broken Access Control
+6. Security Misconfiguration
+7. Cross-Site Scripting (XSS)
+8. Insecure Deserialization
+9. Using Components With Known Vulnerabilities
+10. Insufficient Logging And Monitoring
+
+### 防禦面: 使用 OpenVAS 進行弱點掃描 (待更新)
 
 [Ref](https://ithelp.ithome.com.tw/articles/10216345)
