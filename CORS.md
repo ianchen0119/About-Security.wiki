@@ -1,1 +1,0 @@
-# CORS: Cross-Origin-Resourece-sharing
