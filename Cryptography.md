@@ -39,6 +39,20 @@
     - 擴張性
     - 常見: MD2, MD4, MD5, SHA-0, SHA-1, SHA-2
 
+### 加密模式
+- 基本：
+    - ECB
+    - CBC
+    - OFB
+    - CFB
+- 認證模式（AE，Authenticated Encryption）：
+    - CCM
+    - GCM
+    - GWC
+    - EAX
+    - IAPM
+    - OCB
+
 ### 古典密碼學
 
 常見的古典密碼學有四種手段：
