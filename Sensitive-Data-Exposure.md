@@ -10,7 +10,9 @@
 > [ZD-2019-01264](https://zeroday.hitcon.org/vulnerability/ZD-2019-01264)
 
 因為伺服器管理者錯誤設定了伺服器的安全組態，導致有心人士可以在目錄中查找到網站原始碼:
+
 ![](https://zeroday.hitcon.org/api/vulnerability/4877/attachments/d6e11a622df820fbf4b262efd5d2b471)
-進而從原始碼當中取得資料庫的連線資訊\|/
+
+進而從原始碼當中取得資料庫的連線資訊\\|/
 
 > 傳說 twitter 有個 hashtag: #opendir 可以看到很多有趣的東西
