@@ -8,6 +8,7 @@
 - [XSS](https://github.com/ianchen0119/About-Security/wiki/XSS)
 - [SSRF](https://github.com/ianchen0119/About-Security/wiki/SSRF)
 - [CORS](https://github.com/ianchen0119/About-Security/wiki/CORS:-Cross-Origin-Resourece-sharing)
+- [CSP](https://github.com/ianchen0119/About-Security/wiki/CSP:-Content-Security-Policy)
 ## Reverse
 
 ## [Crypt](https://github.com/ianchen0119/About-Security/wiki/Cryptography)
