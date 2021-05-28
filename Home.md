@@ -1,4 +1,4 @@
-Welcome to the About-Security wiki!
+本來想發展成 Wiki 做教學用途，後來覺得記錄打 CTF 獲得的新知更有趣一些。
 
 ## PWN
 - [Lazy binding](https://github.com/ianchen0119/About-Security/wiki/Lazy-binding)
@@ -11,4 +11,4 @@ Welcome to the About-Security wiki!
 ## Reverse
 
 ## [Crypt](https://github.com/ianchen0119/About-Security/wiki/Cryptography)
-- [資安即國安2.0](https://www.ithome.com.tw/news/144172)
+
