@@ -1,5 +1,10 @@
-本來想發展成 Wiki 做教學用途，後來覺得記錄打 CTF 獲得的新知更有趣一些。
+本來想發展成 Wiki 做教學用途，後來覺得記錄漏洞回報以及打 CTF 獲得的新知更有趣一些。
 
+## Basic
+- [Introduction: CTF](https://github.com/ianchen0119/About-Security/wiki/Introduction:-CTF)
+- [Kali linux](https://github.com/ianchen0119/About-Security/wiki/%E6%83%A1%E6%84%8F%E9%9B%86%E5%90%88%E9%AB%94:-Kali-Linux)
+- [弱點掃描工具](https://github.com/ianchen0119/About-Security/wiki/%E5%BC%B1%E9%BB%9E%E6%8E%83%E6%8F%8F%E5%B7%A5%E5%85%B7)
+- [漏洞回報](https://github.com/ianchen0119/About-Security/wiki/%E6%BC%8F%E6%B4%9E%E5%9B%9E%E5%A0%B1%E5%B9%B3%E5%8F%B0)
 ## PWN
 - [Lazy binding](https://github.com/ianchen0119/About-Security/wiki/Lazy-binding)
 ## Web
@@ -10,6 +15,9 @@
 - [SSRF](https://github.com/ianchen0119/About-Security/wiki/SSRF)
 - [CORS](https://github.com/ianchen0119/About-Security/wiki/CORS:-Cross-Origin-Resourece-sharing)
 - [CSP](https://github.com/ianchen0119/About-Security/wiki/CSP:-Content-Security-Policy)
+- [Broken Access Control](https://github.com/ianchen0119/About-Security/wiki/Broken-Access-Control)
+- [Sensitive Data Exposure](https://github.com/ianchen0119/About-Security/wiki/Sensitive-Data-Exposure)
+- [CSRF](https://github.com/ianchen0119/About-Security/wiki/CSRF)
 ## Reverse
 
 ## [Crypt](https://github.com/ianchen0119/About-Security/wiki/Cryptography)
