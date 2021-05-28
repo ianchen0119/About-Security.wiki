@@ -3,6 +3,7 @@
 ## PWN
 - [Lazy binding](https://github.com/ianchen0119/About-Security/wiki/Lazy-binding)
 ## Web
+- [OWASP Top 10](https://github.com/ianchen0119/About-Security/wiki/OWASP-Top-10)
 - [Path traversal](https://github.com/ianchen0119/About-Security/wiki/Path-traversal)
 - [SQL Injection](https://github.com/ianchen0119/About-Security/wiki/SQL-Injection)
 - [XSS](https://github.com/ianchen0119/About-Security/wiki/XSS)
