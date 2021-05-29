@@ -19,6 +19,6 @@
 - [Sensitive Data Exposure](https://github.com/ianchen0119/About-Security/wiki/Sensitive-Data-Exposure)
 - [CSRF](https://github.com/ianchen0119/About-Security/wiki/CSRF)
 ## Reverse
-
+- [學習成為人體 PE Parser](https://github.com/ianchen0119/About-Security/wiki/%E5%AD%B8%E7%BF%92%E6%88%90%E7%82%BA%E4%BA%BA%E9%AB%94-PE-Parser)
 ## [Crypt](https://github.com/ianchen0119/About-Security/wiki/Cryptography)
 
