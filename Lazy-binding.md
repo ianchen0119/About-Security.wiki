@@ -32,21 +32,12 @@
 
 Lazy-binding 雖能夠大幅度的提升程式的執行效率，但也因為該機制需要 GOT 能夠被寫入，所以如果有有心人士將 PLT 的對應位置改成 system call 的位置，那呼叫 `plt function` 時便會變呼叫 `system call` ，這點需要特別注意。
 
-### Protection
+### 如何找到 libc_base
+```shell=
+readelf -a ./libc.so.6 | grep puts
+```
+- 取得有用到的 libc 函式，如: `puts_got`
+- `puts_got` 的 value 就會等於 libc_base 加上 `puts_lic` (有點像是相對位置)
 
-- CANARY
-- FORTIFY
-- NX
-- PIE
-- RELRO
-    - disabled: 歡迎光臨 Myfone :3
-    - partial: 僅 `.got.plt` 可寫
-    - full: [READ-ONLY]
-
-## 輔助工具
-- pestudio
-- IDA
-- [gdb](https://github.com/ianchen0119/AwesomeCS/wiki/3-2-GNU-Debugger)
-- gdb-peda
-- [pwntools](https://github.com/Gallopsled/pwntools)
-    ![](https://i.imgur.com/hjkb944.png)
+取得 libc_base 後，我們就可以取得指定的 libc 函式，像是:
+system_got 的 value = libc_base + system_libc
