@@ -64,7 +64,7 @@ RELRO 的關閉方式:
 gcc -z norelro -o test test.c
 ```
 
-#### ASLR
+### ASLR
 Address space layout randomization (ASLR) 是作業系統對 Process 的保護機制，會對 Stack, Heap, library 的位址進行部分隨機化。
 關閉方式:
 ```shell=
