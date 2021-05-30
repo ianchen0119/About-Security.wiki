@@ -31,7 +31,15 @@ checksec
 gcc -fno-stack-protector -o test main.c
 ```
 ### FORTIFY
-
+FORTIFY 用於檢查 bufferflow ，當程式使用了大量的 string op 或是 memory op (如: `memcpy`, `memset`, `strcpy`, `sprintf`, `gets`...) ，可以在編譯時啟用 FORTIFY 。
+編譯時檢查:
+```shell=
+gcc -D_FORTIFY_SOURCE=1
+```
+每次執行時檢查:
+```shell=
+gcc -D_FORTIFY_SOURCE=2
+```
 ### NX
 NX 又稱為 Data Execution Prevention (DEP) ，主要用來防範注入惡意 shellcode 的問題。
 基本上， NX 就是讓:
@@ -39,10 +47,13 @@ NX 又稱為 Data Execution Prevention (DEP) ，主要用來防範注入惡意 s
 - 可執行的區段不可寫
 所以在解 shell code 類型的題目時需要關閉 NX :
 ```shell=
-gcc -z execstack -o test test.c
+gcc test.c -z execstack -o test 
 ```
 ### PIE
-
+Position-Independent Executable (PIE) ，用於將執行檔的 Data 以及 Code section 噴進隨機化的記憶體位址，大大提高被利用的難度，關閉 PIE 的方式為:
+```shell=
+gcc test.c -no-pie -o test
+```
 ### RELRO
 - disabled: 歡迎光臨 Myfone :3
 - partial: 僅 .got.plt 可寫， Linkmap 不可寫
@@ -51,4 +62,11 @@ gcc -z execstack -o test test.c
 RELRO 的關閉方式:
 ```shell=
 gcc -z norelro -o test test.c
+```
+
+#### ASLR
+Address space layout randomization (ASLR) 是作業系統對 Process 的保護機制，會對 Stack, Heap, library 的位址進行部分隨機化。
+關閉方式:
+```shell=
+# echo 0 > /proc/sys/kernel/randomize_va_space
 ```
