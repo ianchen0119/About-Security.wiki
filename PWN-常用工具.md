@@ -1,3 +1,14 @@
+## pestudio
+
+## IDA
+
+## [gdb](https://github.com/ianchen0119/AwesomeCS/wiki/3-2-GNU-Debugger)
+- gdb-peda
+
+## [pwntools](https://github.com/Gallopsled/pwntools)
+
+![](https://i.imgur.com/hjkb944.png)
+
 ```python=
 from pwn import *
   2 context(arch = 'i386', os = 'linux')
