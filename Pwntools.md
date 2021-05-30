@@ -10,3 +10,10 @@ from pwn import *
   9 r.sendline(p32(0x4210824)) # 將 16 進制轉換成 32 bits 的字串
  10 r.interactive()
 ```
+### 連上 GDB
+1. 在 exploit.py 加上 `raw_input()` 並執行
+2. 這時候我們會拿到目標的 Process I'd
+3. 拿到 pid 以後，打開 GDB 並輸入:
+```shell=
+attach your_pid_number
+```
