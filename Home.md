@@ -7,6 +7,7 @@
 - [漏洞回報](https://github.com/ianchen0119/About-Security/wiki/%E6%BC%8F%E6%B4%9E%E5%9B%9E%E5%A0%B1%E5%B9%B3%E5%8F%B0)
 ## PWN
 - [Lazy binding](https://github.com/ianchen0119/About-Security/wiki/Lazy-binding)
+- [BOF](https://github.com/ianchen0119/About-Security/wiki/Buffer-overflow)
 ## Web
 - [OWASP Top 10](https://github.com/ianchen0119/About-Security/wiki/OWASP-Top-10)
 - [Path traversal](https://github.com/ianchen0119/About-Security/wiki/Path-traversal)
