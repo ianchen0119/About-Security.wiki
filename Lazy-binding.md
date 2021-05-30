@@ -33,7 +33,9 @@
 Lazy-binding 雖能夠大幅度的提升程式的執行效率，但也因為該機制需要 GOT 能夠被寫入，所以如果有有心人士將 PLT 的對應位置改成 system call 的位置，那呼叫 `plt function` 時便會變呼叫 `system call` ，這點需要特別注意。
 
 ### 如何找到 libc_base
+- 方法一
 ```shell=
+ldd ./yourelf
 readelf -a ./libc.so.6 | grep puts
 ```
 - 取得有用到的 libc 函式，如: `puts_got`
@@ -41,3 +43,11 @@ readelf -a ./libc.so.6 | grep puts
 
 取得 libc_base 後，我們就可以取得指定的 libc 函式，像是:
 system_got 的 value = libc_base + system_libc
+
+- 方法二
+使用 **one_gadget** :
+- 可以一次取得 libc 中 get shell 的位址
+- 必須符合條件 (constraints) 且知道 libc_base
+```shell=
+one_gadget /lib/x86_64-linux-gnu/libc.so.6
+```
