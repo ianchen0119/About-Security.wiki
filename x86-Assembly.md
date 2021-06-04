@@ -191,6 +191,8 @@ function 的參數會依序傳給:
 - rdi, rsi, rdx, rcx, r8, r9
 - 如果超過 6 個參數，通通丟到 Stack 內
 
+> 更多資訊可以參考 [x86 calling conventions](https://en.wikipedia.org/wiki/X86_calling_conventions) 。
+
 ## Reference
 - [BambooFox 社課](https://www.youtube.com/watch?v=h_OoO_YhtAE)
 - [你所不知道的 C 語言: 函式呼叫篇](https://hackmd.io/@dange/rk9xmgHKX?type=view)
