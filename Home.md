@@ -1,4 +1,4 @@
-本來想發展成 Wiki 做教學用途，後來覺得記錄漏洞回報以及打 CTF 獲得的新知更有趣一些。
+個人的資安筆記。
 
 ## Basic
 - [Introduction: CTF](https://github.com/ianchen0119/About-Security/wiki/Introduction:-CTF)
