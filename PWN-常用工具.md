@@ -1,9 +1,11 @@
 ## pestudio
 
 ## IDA
-
+- IDA Pro
 ## [gdb](https://github.com/ianchen0119/AwesomeCS/wiki/3-2-GNU-Debugger)
 - gdb-peda
+- .gdbinit
+- gef
 
 ## [pwntools](https://github.com/Gallopsled/pwntools)
 
