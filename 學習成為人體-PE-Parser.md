@@ -45,7 +45,9 @@ PE (Portable Executable) 是一種用於可執行文件、目標文件和動態�
 透過讀取 DOS Header 獲得 NT Headers 的起始位址以後，我們就可以對 PE 檔案做更進一步的檢驗。
 NT Headers 共包含了兩大結構，分別是 File Header 以及 Optional Header 。
 ### File Header
+
 ![](https://i.imgur.com/1hVgEzv.png)
+
 參考上圖，在 File Header 結構中有多個屬性，每個屬性代表的資訊如下:
 - Machine 
     紀錄 PE 檔案所存放的機械碼屬於哪一種指令集架構:
@@ -74,6 +76,7 @@ NT Headers 共包含了兩大結構，分別是 File Header 以及 Optional Head
 ### Optional Header
 
 ![](https://www.researchgate.net/profile/Mohamed-Belaoued/publication/312032405/figure/fig2/AS:446360207007745@1483431974413/Structure-of-the-PE-optional-header-and-location-of-the-IAT.png)
+
 > [Source](https://www.researchgate.net/figure/Structure-of-the-PE-optional-header-and-location-of-the-IAT_fig2_312032405)
 
 Optional Header 的中文稱**可選段**，實際上，如果要讓 PE 能夠順利地被執行程式裝載器使用， Optional Header 為必備的。
