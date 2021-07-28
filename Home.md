@@ -3,7 +3,7 @@
 ## Basic
 - [Introduction: CTF](https://github.com/ianchen0119/About-Security/wiki/Introduction:-CTF)
 - [Kali linux](https://github.com/ianchen0119/About-Security/wiki/%E6%83%A1%E6%84%8F%E9%9B%86%E5%90%88%E9%AB%94:-Kali-Linux)
-- [弱點掃描工具](https://github.com/ianchen0119/About-Security/wiki/%E5%BC%B1%E9%BB%9E%E6%8E%83%E6%8F%8F%E5%B7%A5%E5%85%B7)
+- [弱點掃描工具](https://github.com/ianchen0119/About-Security/wiki/%E5%BC%B1%E9%BB%9E%E6%8E%83%E6%8F%8F)
 - [練習滲透測試](https://github.com/ianchen0119/About-Security/wiki/%E7%B7%B4%E7%BF%92%E6%BB%B2%E9%80%8F%E6%B8%AC%E8%A9%A6)
 - [漏洞回報](https://github.com/ianchen0119/About-Security/wiki/%E6%BC%8F%E6%B4%9E%E5%9B%9E%E5%A0%B1%E5%B9%B3%E5%8F%B0)
 ## PWN
