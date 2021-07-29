@@ -196,3 +196,4 @@ function 的參數會依序傳給:
 ## Reference
 - [BambooFox 社課](https://www.youtube.com/watch?v=h_OoO_YhtAE)
 - [你所不知道的 C 語言: 函式呼叫篇](https://hackmd.io/@dange/rk9xmgHKX?type=view)
+- [Segment](https://finalfrank.pixnet.net/blog/post/22992166)
