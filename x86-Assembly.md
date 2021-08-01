@@ -198,3 +198,4 @@ function 的參數會依序傳給:
 - [你所不知道的 C 語言: 函式呼叫篇](https://hackmd.io/@dange/rk9xmgHKX?type=view)
 - [x86 register](https://finalfrank.pixnet.net/blog/post/22992166)
 - [x64dbg - 第十一章 | 反匯編練習(二) 下](https://morosedog.gitlab.io/x64dbg-20190731-x64dbg-11/)
+- [x86-assembly-pointers](https://stackoverflow.com/questions/43769467/x86-assembly-pointers)
