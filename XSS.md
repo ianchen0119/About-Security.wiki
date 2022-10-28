@@ -8,7 +8,7 @@
 - 儲存型 / Stored XSS
   > 案例參考: [ZD-2021-00009](https://zeroday.hitcon.org/vulnerability/ZD-2021-00009)
 
-  如果惡意代碼會儲存到後端資料庫中，並且惡意代碼是會在客戶端的瀏覽器被執行的，這類的 XSS 就屬於 Stored XSS 。
+  如果惡意代碼會儲存到後端資料庫中，並且惡意代碼是會在客戶端的瀏覽器被執行的，這類的 XSS 就屬於 Stored XSS。
 - DOM Based XSS
   > 案例參考: [ZD-2020-01067](https://zeroday.hitcon.org/vulnerability/ZD-2020-01067)
 
@@ -49,12 +49,12 @@ example:
 
 | 原始字元 | HTML 跳脫字元 |
 | - | - |
-| < | &lt; |
-| > | &gt; |
-| " | &quot; |
-| ' | &#x27; |
-| / | &#x2F; |
-| & | &amp; |
+| `<` | `&lt;` |
+| `>` | `&gt;` |
+| `"` | `&quot;` |
+| `'` | `&#x27;` |
+| `/` | `&#x2F;` |
+| `&` | `&amp;` |
 
 至於 DOM Based XSS ，可以將上面有弱點的程式碼替換成:
 
